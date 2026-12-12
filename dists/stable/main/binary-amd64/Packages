@@ -1,0 +1,192 @@
+Package: koloq-1.0.0-rc.1
+Version: 1.0.0~rc.1
+Architecture: amd64
+Maintainer: Koloq contributors <packages@koloq.org>
+Section: devel
+Priority: optional
+Homepage: https://koloq.org
+Depends: libc6 (>= 2.31)
+Installed-Size: 146116
+Description: Koloq Development Kit: compiler, virtual machine, package manager and tools
+ This version installed under /usr/lib/koloq/1.0.0-rc.1, beside the others; the koloq package links its commands into /usr/bin.
+Filename: pool/main/k/koloq-1.0.0-rc.1/koloq-1.0.0-rc.1_amd64.deb
+Size: 20682712
+MD5sum: e92e6e344f4a16ce7330c7c08772764d
+SHA256: 024a27e2c1681a3605e71b0dfaa48b68d412e564545d3bcdeed7ef839006602c
+
+Package: koloq-1.0.0-rc.2.b36
+Version: 1.0.0~rc.2+b36
+Architecture: amd64
+Maintainer: Koloq contributors <packages@koloq.org>
+Section: devel
+Priority: optional
+Homepage: https://koloq.org
+Depends: libc6 (>= 2.31)
+Installed-Size: 148776
+Description: Koloq Development Kit: compiler, virtual machine, package manager and tools
+ This version installed under /usr/lib/koloq/1.0.0-rc.2+b36, beside the others; the koloq package links its commands into /usr/bin.
+Filename: pool/main/k/koloq-1.0.0-rc.2.b36/koloq-1.0.0-rc.2.b36_amd64.deb
+Size: 20699552
+MD5sum: 9b65508ce55662ada61a45d13b84b670
+SHA256: 344e36c0aa2c9951120ebed2609e75c96bd427f5cbf90280e70857517ebcebcf
+
+Package: koloq-1.0.0-rc.2
+Version: 1.0.0~rc.2
+Architecture: amd64
+Maintainer: Koloq contributors <packages@koloq.org>
+Section: devel
+Priority: optional
+Homepage: https://koloq.org
+Depends: libc6 (>= 2.31)
+Installed-Size: 146204
+Description: Koloq Development Kit: compiler, virtual machine, package manager and tools
+ This version installed under /usr/lib/koloq/1.0.0-rc.2, beside the others; the koloq package links its commands into /usr/bin.
+Filename: pool/main/k/koloq-1.0.0-rc.2/koloq-1.0.0-rc.2_amd64.deb
+Size: 20592572
+MD5sum: 7866537a9b10f703073bc62fe04950a4
+SHA256: 1b4e6d689dd0aabf830314ab41fafbf7e36d5a73263f2d4084a2c87208a24cb7
+
+Package: koloq-runtime-1.0.0-rc.1
+Version: 1.0.0~rc.1
+Architecture: amd64
+Maintainer: Koloq contributors <packages@koloq.org>
+Section: devel
+Priority: optional
+Homepage: https://koloq.org
+Depends: libc6 (>= 2.31)
+Installed-Size: 13372
+Description: Koloq Runtime: runs Koloq programs and applications
+ This version installed under /usr/lib/koloq/runtime-1.0.0-rc.1, beside the others; the koloq-runtime package links its commands into /usr/bin.
+Filename: pool/main/k/koloq-runtime-1.0.0-rc.1/koloq-runtime-1.0.0-rc.1_amd64.deb
+Size: 3861788
+MD5sum: 7fdaa7cf942c6d9eb6d15d7c15dfafa4
+SHA256: a4d3b9cf60843c8183b8b14b262323a88177a4221d10d4fbab7ba518abed26b4
+
+Package: koloq-runtime-1.0.0-rc.2.b36
+Version: 1.0.0~rc.2+b36
+Architecture: amd64
+Maintainer: Koloq contributors <packages@koloq.org>
+Section: devel
+Priority: optional
+Homepage: https://koloq.org
+Depends: libc6 (>= 2.31)
+Installed-Size: 13396
+Description: Koloq Runtime: runs Koloq programs and applications
+ This version installed under /usr/lib/koloq/runtime-1.0.0-rc.2+b36, beside the others; the koloq-runtime package links its commands into /usr/bin.
+Filename: pool/main/k/koloq-runtime-1.0.0-rc.2.b36/koloq-runtime-1.0.0-rc.2.b36_amd64.deb
+Size: 3873100
+MD5sum: 93bdb212af59b22daea8e8b0a0b2ccf8
+SHA256: 95ee385c4bff9f89e7162abc3962119e10e367370b7278e505ee2b906dc435bd
+
+Package: koloq-runtime-1.0.0-rc.2
+Version: 1.0.0~rc.2
+Architecture: amd64
+Maintainer: Koloq contributors <packages@koloq.org>
+Section: devel
+Priority: optional
+Homepage: https://koloq.org
+Depends: libc6 (>= 2.31)
+Installed-Size: 13376
+Description: Koloq Runtime: runs Koloq programs and applications
+ This version installed under /usr/lib/koloq/runtime-1.0.0-rc.2, beside the others; the koloq-runtime package links its commands into /usr/bin.
+Filename: pool/main/k/koloq-runtime-1.0.0-rc.2/koloq-runtime-1.0.0-rc.2_amd64.deb
+Size: 3862832
+MD5sum: 072b9fa3a70ef8f093b43f5fcab6e451
+SHA256: 538827e99b7ca8a174d6139b593104db8a6893f35f990e313988a62d296c5b6f
+
+Package: koloq-runtime
+Version: 1.0.0~rc.1
+Architecture: amd64
+Maintainer: Koloq contributors <packages@koloq.org>
+Section: devel
+Priority: optional
+Homepage: https://koloq.org
+Depends: koloq-runtime-1.0.0-rc.1 (= 1.0.0~rc.1)
+Conflicts: koloq
+Description: Koloq Runtime: runs Koloq programs and applications
+ The commands of the version 1.0.0-rc.1, in /usr/bin.
+Filename: pool/main/k/koloq-runtime/koloq-runtime_1.0.0-rc.1_amd64.deb
+Size: 888
+MD5sum: 24ac3b7990af5f9484d0092060f4eed5
+SHA256: 60b8e2bbd710f1c89a2f73245ef43a05a4b7073662074927c8f79ab1f82df04f
+
+Package: koloq-runtime
+Version: 1.0.0~rc.2+b36
+Architecture: amd64
+Maintainer: Koloq contributors <packages@koloq.org>
+Section: devel
+Priority: optional
+Homepage: https://koloq.org
+Depends: koloq-runtime-1.0.0-rc.2.b36 (= 1.0.0~rc.2+b36)
+Conflicts: koloq
+Description: Koloq Runtime: runs Koloq programs and applications
+ The commands of the version 1.0.0-rc.2+b36, in /usr/bin.
+Filename: pool/main/k/koloq-runtime/koloq-runtime_1.0.0-rc.2.b36_amd64.deb
+Size: 900
+MD5sum: c8a3b09872d4e1ddd70206110a212fc2
+SHA256: 4587c874b1c9c688ad3081e10523bacb05c1ac84390cc2b03efdc8cf776e76af
+
+Package: koloq-runtime
+Version: 1.0.0~rc.2
+Architecture: amd64
+Maintainer: Koloq contributors <packages@koloq.org>
+Section: devel
+Priority: optional
+Homepage: https://koloq.org
+Depends: koloq-runtime-1.0.0-rc.2 (= 1.0.0~rc.2)
+Conflicts: koloq
+Description: Koloq Runtime: runs Koloq programs and applications
+ The commands of the version 1.0.0-rc.2, in /usr/bin.
+Filename: pool/main/k/koloq-runtime/koloq-runtime_1.0.0-rc.2_amd64.deb
+Size: 888
+MD5sum: e29ca2a7de548d058bb92c1b0432e270
+SHA256: 8714022593130f269d88d929f29f6be7da63b005334ac7b2abfb6c3a06ac2c38
+
+Package: koloq
+Version: 1.0.0~rc.1
+Architecture: amd64
+Maintainer: Koloq contributors <packages@koloq.org>
+Section: devel
+Priority: optional
+Homepage: https://koloq.org
+Depends: koloq-1.0.0-rc.1 (= 1.0.0~rc.1)
+Conflicts: koloq-runtime
+Description: Koloq Development Kit: compiler, virtual machine, package manager and tools
+ The commands of the version 1.0.0-rc.1, in /usr/bin.
+Filename: pool/main/k/koloq/koloq_1.0.0-rc.1_amd64.deb
+Size: 1124
+MD5sum: c22eb7f365a87609c5fb225e710e5237
+SHA256: 03c9eb523b8961433bab18499b0c6b3e6ed3cf9df1e477ee320452e7658330e5
+
+Package: koloq
+Version: 1.0.0~rc.2+b36
+Architecture: amd64
+Maintainer: Koloq contributors <packages@koloq.org>
+Section: devel
+Priority: optional
+Homepage: https://koloq.org
+Depends: koloq-1.0.0-rc.2.b36 (= 1.0.0~rc.2+b36)
+Conflicts: koloq-runtime
+Description: Koloq Development Kit: compiler, virtual machine, package manager and tools
+ The commands of the version 1.0.0-rc.2+b36, in /usr/bin.
+Filename: pool/main/k/koloq/koloq_1.0.0-rc.2.b36_amd64.deb
+Size: 1140
+MD5sum: 723f85dd14497932077c2560d7dfbc1e
+SHA256: 5c22f8e9b37f1c44f0fa5e0be2c1fa98aee078040331039be72583b0d28e4545
+
+Package: koloq
+Version: 1.0.0~rc.2
+Architecture: amd64
+Maintainer: Koloq contributors <packages@koloq.org>
+Section: devel
+Priority: optional
+Homepage: https://koloq.org
+Depends: koloq-1.0.0-rc.2 (= 1.0.0~rc.2)
+Conflicts: koloq-runtime
+Description: Koloq Development Kit: compiler, virtual machine, package manager and tools
+ The commands of the version 1.0.0-rc.2, in /usr/bin.
+Filename: pool/main/k/koloq/koloq_1.0.0-rc.2_amd64.deb
+Size: 1120
+MD5sum: 66313f48dceac98192b55279a5d2690a
+SHA256: 241521d633753a5441c36d89226b61e6d6c00853338bc1c2931bd5c45dad2586
+

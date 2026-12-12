@@ -1,0 +1,32 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: koloq
+Label: Koloq
+Suite: stable
+Codename: stable
+Date: Sat, 12 Dec 2026 08:13:13 UTC
+Architectures: amd64 arm64
+Components: main
+Description: Koloq Development Kit and Koloq Runtime
+SHA256:
+ 13dbc21f4af498eeb93ebda2ae5269d17ee5e3fbf4a33069b16cafe0f698d0bf             7319 main/binary-amd64/Packages
+ 35b6d9c572c57d8c82c16d7959106483fc15c12273a493797fde5aafa0036e89             1500 main/binary-amd64/Packages.gz
+ 1e3eae07ca2f50d69a7d7eeb1313e548fa7cd6957713b7416939213691fa9d7a             7319 main/binary-arm64/Packages
+ 32e5e575c8bfff056f2594a1988596a5b2bb45c033230b41926eea390fb4023a             1501 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEKYqF5K9FgEJ6TzKiqYu44cWMGykFAmsdAhkACgkQqYu44cWM
+GymoBA//cnICxpaI1ege23llqiwxqEJGrlG5LsuWAMSqfSCKu87m2bO4/RTWEfrF
+ZhugoRXz+wirk6K/532STDnqxFc1sfff8JWSrfZ5gnWNHIVz2kT8+yWg6d2Ly9o1
+iXCFQ7crh/RAersSFdkog4+4b4IurY9X+20P/EkOHkf4b5MnfuKygyfwYQcmqrID
+yL/sTzTvOx6G3VGnrv5R6I01x/o0cuqdtMrPr15iMoRQ9sBfW2SDhfDhfMq97W7/
+PtdhORrvM96FgDn28qCRs33Pgmntkba9kYy50Iy1VJT7XKsiInTl05zDdTZIhhoH
+zQw0UtZvVQcA9N2mDVj1saJY5JwpfhnpHDFhLXLbD5X/nkYUZ9Rx03ZETHzQ/Iht
++2Cg04UavAbaHt6jZMAwtgM0txos9pkiqZpXXgfMaY14diM1VtKUs5C6VBnAqBMj
+yzELn+N+urG0AplucTcaQtBS0tAHucsNULhY0nSbglsWhpLyu2yuXd9ewgzoAJ3u
+g54cLE5V4JHbyOwmYA8tCGWXy4Q5XbreFNnnfYWnvz1Bbk6lsQE1jI3oP1GFVGn1
+YIzDXPYOO5SSYxqzR+wh7iGxIbIQM+y3G3FhJuB6DMyciMzDkAYWseogaB+pt+JE
+xlZr/11jL7ixoPtlEmr9RZR/0IU4DjqQPCH+xgnmOoc5czjO59E=
+=HBn9
+-----END PGP SIGNATURE-----

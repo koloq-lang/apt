@@ -1,0 +1,13 @@
+Origin: koloq
+Label: Koloq
+Suite: stable
+Codename: stable
+Date: Sat, 12 Dec 2026 08:13:13 UTC
+Architectures: amd64 arm64
+Components: main
+Description: Koloq Development Kit and Koloq Runtime
+SHA256:
+ 13dbc21f4af498eeb93ebda2ae5269d17ee5e3fbf4a33069b16cafe0f698d0bf             7319 main/binary-amd64/Packages
+ 35b6d9c572c57d8c82c16d7959106483fc15c12273a493797fde5aafa0036e89             1500 main/binary-amd64/Packages.gz
+ 1e3eae07ca2f50d69a7d7eeb1313e548fa7cd6957713b7416939213691fa9d7a             7319 main/binary-arm64/Packages
+ 32e5e575c8bfff056f2594a1988596a5b2bb45c033230b41926eea390fb4023a             1501 main/binary-arm64/Packages.gz
